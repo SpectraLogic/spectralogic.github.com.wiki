@@ -54,6 +54,18 @@ try {
 }
 ```
 
+## `final` Classes
+If a class has all static methods, like a utils class, it must be declared `final`
+
+Example:
+```java
+public final class Util {
+    public static void doSomething() {
+        System.out.println("static util method, in a final class");
+    }
+}
+```
+
 ## `{` Placement
 The `{` should be placed at the end of the line with one space to the left, followed by a newline.
 
@@ -96,14 +108,3 @@ public class Example {
 }
 ```
 
-## `final` Classes
-If a class has all static methods, like a utils class, it should be declared `final`
-
-Example:
-```java
-public final class Util {
-    public static void doSomething() {
-        System.out.println("static util method, in a final class");
-    }
-}
-```
