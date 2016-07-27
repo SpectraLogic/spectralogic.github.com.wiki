@@ -108,3 +108,11 @@ public class Example {
 }
 ```
 
+## LOG statements
+In the SDK and CLI, LOG statements are useful to users and developers.  There can be a performance hit if the LOG statement is not used correctly, in which messages are not printed at the current LOG_LEVEL are still evaluated.
+
+The following two lines will yield the exact same output. However, in case of a disabled logging statement, the second variant will outperform the first variant by a factor of at least 30.
+```
+logger.debug("The new entry is "+entry+".");
+logger.debug("The new entry is {}.", entry);
+```
