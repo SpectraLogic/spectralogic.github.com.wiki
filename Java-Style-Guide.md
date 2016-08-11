@@ -113,6 +113,6 @@ In the SDK and CLI, LOG statements are useful to users and developers.  There ca
 
 The following two lines will yield the exact same output. However, in case of a disabled logging statement, the second variant will outperform the first variant by a factor of at least 30.
 ```
-logger.debug("The new entry is "+entry+".");
-logger.debug("The new entry is {}.", entry);
+logger.debug("The new entry is "+entry+"."); // Incorrect
+logger.debug("The new entry is {}.", entry); // Correct
 ```
