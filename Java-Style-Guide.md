@@ -99,7 +99,7 @@ Constant variables should be declared to use the `final` and `static` keywords, 
 Example:
 ```java
 public class Example {
-    private static final Logger LOG = LoggerFactory.getLogger(Example.class);
+    private static final Logger LOG = LoggerFactory.getLogger(Example.class); // Always name the logger with the class name
     private static final String CONSTANT_VARIABLE = "constant variable";
     
     public void method() {
@@ -112,7 +112,7 @@ public class Example {
 In the SDK and CLI, LOG statements are useful to users and developers.  There can be a performance hit if the LOG statement is not used correctly, in which messages are not printed at the current LOG_LEVEL are still evaluated.
 
 The following two lines will yield the exact same output. However, in case of a disabled logging statement, the second variant will outperform the first variant by a factor of at least 30.
-```
-logger.debug("The new entry is "+entry+"."); // Incorrect
+```java
+logger.debug("The new entry is " + entry + "."); // Incorrect
 logger.debug("The new entry is {}.", entry); // Correct
 ```
