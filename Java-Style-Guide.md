@@ -79,7 +79,7 @@ public void func() {
 ```
 
 ## Conditional Statements
-Following a conditional statement i.e. (`if`, `while`, `for`) there must be one space followed by the conditional statement.
+Following a conditional statement i.e. (`if`, `while`, `for`) there must be one space followed by the conditional statement.  Curly braces should never be omitted, when where it would still be syntactically correct.
 
 Example:
 ```java
