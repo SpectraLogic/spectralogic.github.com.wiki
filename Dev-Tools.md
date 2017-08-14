@@ -32,9 +32,14 @@ Gradle is used to build all of the java projects that are hosted by spectra logi
 NUnit
 ------
 Nunit runs the .NET unit tests on your desktop. If it passes NUnit, it will likely pass Travis Ci.
-(http://www.nunit.org/index.php?p=download)
+[Nunit](http://www.nunit.org/index.php?p=download)
 
 Fiddler
 ------
 Fiddler is a web proxy that lets you examine the requests and responses. Installs on .NET, but shows all traffic.
-(http://www.telerik.com/fiddler)
+[Fiddler](http://www.telerik.com/fiddler)
+
+ZAP Attack Proxy
+------
+ZAP Attack Proxy is a proxy server that you can use instead of Fiddler.  This is useful when developing on Linux or Mac platforms.
+[ZAP Attack Proxy](https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project)
